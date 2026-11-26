@@ -13,16 +13,16 @@
 ### v1.7 (2026-11-26)
 
 - **新增文件**：
-  - `Test/test_gdn_layer.py` - GDNAttention 与 HF Qwen3_5GatedDeltaNet 数值对拍：prefill+decode、chunked prefill 跨块状态续算、双序列 packed 的 slot 隔离
-  - `Test/test_qwen3_5_model.py` - Qwen3.5-0.8B 文本侧验证：单层 attention 对拍（--layer）、真实权重冒烟（--smoke）、贪心生成对拍（--parity）
+  - `Test/test_gdn_layer.py` - GDNAttention与HF Qwen3_5GatedDeltaNet数值对拍
+  - `Test/test_qwen3_5_model.py` - Qwen3.5-0.8B文本侧验证
 - **修改文件**：
-  - `engine/llm_engine.py` - `exit()` 增加幂等守卫，避免 atexit 二次调用抛 AttributeError
-  - `pyproject.toml` - transformers 最低版本提升到 4.57（Qwen3_5 模型类所需）
+  - `engine/llm_engine.py` - `exit()` 增加幂等守卫，避免atexit二次调用抛AttributeError
+  - `pyproject.toml` - transformers最低版本提升到4.57（Qwen3_5 模型类所需）
 
 ### v1.6 (2026-11-14)
 
 - **新增文件**：
-  - `models/qwen3_5.py` - Qwen3.5-0.8B文本侧模型实现：GDN与全注意力混合的24层解码器、q_proj双投影含gate、Gemma归一化、partial rotary
+  - `models/qwen3_5.py` - Qwen3.5-0.8B文本侧模型实现
 - **修改文件**：
   - `models/models.py` - 注册 `qwen3_5` 与 `qwen3_5_text`
 
